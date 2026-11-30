@@ -9,8 +9,8 @@
             document.documentElement.setAttribute('data-tema', localStorage.getItem('tema') === 'claro' ? 'claro' : 'escuro');
         } catch (erro) { }
     </script>
+    <link rel="icon" type="image/png" href="/img/dv.jpg" />
     <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="tecnologias.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -164,18 +164,79 @@
 
             <article class="projetos-card">
                 <div class="projeto-midia">
-                    <img src="img/cadastro.png" alt="Projeto Cadastro de Usuários" class="projeto-imagem" loading="lazy"
-                        data-i18n-alt="proj.1.alt">
+                    <img src="img/Devburguer.png" alt="Projeto DevBurguer" class="projeto-imagem" loading="lazy"
+                        data-i18n-alt="proj.6.alt">
+                    <video class="projeto-video" src="videos/dev%20burguer.mp4" muted loop playsinline
+                        preload="none"></video>
                 </div>
                 <div class="div-projetos">
-                    <h3 class="projeto-titulo" data-i18n="proj.1.titulo">Cadastro de Usuários</h3>
-                    <p class="projeto-descricao" data-i18n="proj.1.desc">Aplicação Full Stack de cadastro e
-                        gerenciamento de usuários, com listagem e integração entre front-end e back-end por meio de uma
-                        API REST, em uma interface responsiva.</p>
+                    <h3 class="projeto-titulo" data-i18n="proj.6.titulo">DevBurguer – Sistema de Hamburgueria</h3>
+                    <p class="projeto-descricao" data-i18n="proj.6.desc">Hamburgueria Full Stack com cardápio, carrinho
+                        e pagamento via Stripe, painel administrativo e login de usuários.</p>
                     <div class="projeto-tecnologias">
                         <span class="projeto-chip"><i class="devicon-react-original colored"></i>React</span>
                         <span class="projeto-chip"><i class="devicon-nodejs-plain colored"></i>Node.js</span>
-                        <span class="projeto-chip"><i class="devicon-styledcomponents-plain colored"></i>Styled
+                        <span class="projeto-chip"><i class="devicon-postgresql-plain colored"></i>PostgreSQL</span>
+                        <span class="projeto-chip"><i class="devicon-mongodb-plain colored"></i>MongoDB</span>
+                        <span class="projeto-chip"><span class="ponto"></span>Stripe</span>
+                        <span class="projeto-chip"><span class="ponto"></span>Styled Components</span>
+                    </div>
+                    <div class="projeto-links">
+                        <a href="https://github.com/danilox100/dev-burguer-interface" target="_blank"
+                            rel="noopener noreferrer" class="projeto-botao"><i
+                                class="devicon-github-original"></i>Front-end</a>
+                        <a href="https://github.com/danilox100/dev-burguer-api" target="_blank"
+                            rel="noopener noreferrer" class="projeto-botao"><i
+                                class="devicon-github-original"></i>Back-end</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="projetos-card">
+                <div class="projeto-midia">
+                    <img src="img/Devbillss.png" alt="Projeto DevBills" class="projeto-imagem" loading="lazy"
+                        data-i18n-alt="proj.5.alt">
+                    <video class="projeto-video" src="videos/Devbills.mp4" muted loop playsinline
+                        preload="none"></video>
+                </div>
+                <div class="div-projetos">
+                    <h3 class="projeto-titulo" data-i18n="proj.5.titulo">DevBills – Dashboard Financeiro</h3>
+                    <p class="projeto-descricao" data-i18n="proj.5.desc">Dashboard de finanças pessoais com receitas,
+                        despesas, saldo em tempo real, gráficos e login de usuários.</p>
+                    <div class="projeto-tecnologias">
+                        <span class="projeto-chip"><i class="devicon-react-original colored"></i>React</span>
+                        <span class="projeto-chip"><i class="devicon-typescript-plain colored"></i>TypeScript</span>
+                        <span class="projeto-chip"><i class="devicon-tailwindcss-original colored"></i>Tailwind
+                            CSS</span>
+                        <span class="projeto-chip"><i class="devicon-fastify-plain"></i>Fastify</span>
+                        <span class="projeto-chip"><i class="devicon-prisma-original"></i>Prisma ORM</span>
+                        <span class="projeto-chip"><i class="devicon-mongodb-plain colored"></i>MongoDB</span>
+                    </div>
+                    <div class="projeto-links">
+                        <a href="https://github.com/danilox100/devbills-interface" target="_blank"
+                            rel="noopener noreferrer" class="projeto-botao"><i
+                                class="devicon-github-original"></i>Front-end</a>
+                        <a href="https://github.com/danilox100/devbills-api" target="_blank" rel="noopener noreferrer"
+                            class="projeto-botao"><i class="devicon-github-original"></i>Back-end</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="projetos-card">
+                <div class="projeto-midia">
+                    <img src="img/cadastro.png" alt="Projeto Cadastro de Usuários" class="projeto-imagem" loading="lazy"
+                        data-i18n-alt="proj.1.alt">
+                    <video class="projeto-video" src="videos/Cadastroo usuario.mp4" muted loop playsinline
+                        preload="none"></video>
+                </div>
+                <div class="div-projetos">
+                    <h3 class="projeto-titulo" data-i18n="proj.1.titulo">Cadastro de Usuários</h3>
+                    <p class="projeto-descricao" data-i18n="proj.1.desc">Cadastro e gerenciamento de usuários,
+                        integrando front-end e back-end por uma API REST, em interface responsiva.</p>
+                    <div class="projeto-tecnologias">
+                        <span class="projeto-chip"><i class="devicon-react-original colored"></i>React</span>
+                        <span class="projeto-chip"><i class="devicon-nodejs-plain colored"></i>Node.js</span>
+                        <span class="projeto-chip"><span class="ponto"></span>Styled
                             Components</span>
                     </div>
                     <div class="projeto-links">
@@ -190,32 +251,14 @@
 
             <article class="projetos-card">
                 <div class="projeto-midia">
-                    <img src="img/conversor.png" alt="Projeto Conversor de Moedas" class="projeto-imagem" loading="lazy"
-                        data-i18n-alt="proj.2.alt">
-                </div>
-                <div class="div-projetos">
-                    <h3 class="projeto-titulo" data-i18n="proj.2.titulo">Conversor de Moedas</h3>
-                    <p class="projeto-descricao" data-i18n="proj.2.desc">Um aplicativo web que permite converter valores
-                        entre diferentes
-                        moedas, utilizando taxas de câmbio atualizadas.</p>
-                    <div class="projeto-links">
-                        <a href="https://github.com/danilox100/Conversor-de-moedas" target="_blank"
-                            rel="noopener noreferrer" class="projeto-botao"><i class="devicon-github-original"></i><span
-                                data-i18n="proj.codigo">Código</span></a>
-                    </div>
-                </div>
-            </article>
-
-            <article class="projetos-card">
-                <div class="projeto-midia">
                     <img src="img/image.png" alt="Landing page Mario e Luigi" class="projeto-imagem" loading="lazy"
                         data-i18n-alt="proj.3.alt">
+                    <video class="projeto-video" src="videos/mariio.mp4" muted loop playsinline preload="none"></video>
                 </div>
                 <div class="div-projetos">
                     <h3 class="projeto-titulo" data-i18n="proj.3.titulo">Encanadores Mario e Luigi</h3>
-                    <p class="projeto-descricao" data-i18n="proj.3.desc">Landing page temática para uma empresa fictícia
-                        de encanamentos, inspirada em Mario e Luigi, com design moderno, apresentação dos serviços e
-                        formulário de contato interativo.</p>
+                    <p class="projeto-descricao" data-i18n="proj.3.desc">Landing page temática de uma empresa fictícia
+                        de encanamentos, com serviços e formulário de contato interativo.</p>
                     <div class="projeto-tecnologias">
                         <span class="projeto-chip"><i class="devicon-html5-plain colored"></i>HTML5</span>
                         <span class="projeto-chip"><i class="devicon-css3-plain colored"></i>CSS3</span>
@@ -228,6 +271,140 @@
                     </div>
                 </div>
             </article>
+
+            <article class="projetos-card">
+                <div class="projeto-midia">
+                    <img src="img/conversor.png" alt="Projeto Conversor de Moedas" class="projeto-imagem" loading="lazy"
+                        data-i18n-alt="proj.2.alt">
+                </div>
+                <div class="div-projetos">
+                    <h3 class="projeto-titulo" data-i18n="proj.2.titulo">Conversor de Moedas</h3>
+                    <p class="projeto-descricao" data-i18n="proj.2.desc">Converte valores entre moedas usando taxas de
+                        câmbio atualizadas.</p>
+                    <div class="projeto-tecnologias">
+                        <span class="projeto-chip"><i class="devicon-html5-plain colored"></i>HTML5</span>
+                        <span class="projeto-chip"><i class="devicon-css3-plain colored"></i>CSS3</span>
+                        <span class="projeto-chip"><i class="devicon-javascript-plain colored"></i>JavaScript</span>
+                    </div>
+                    <div class="projeto-links">
+                        <a href="https://github.com/danilox100/Conversor-de-moedas" target="_blank"
+                            rel="noopener noreferrer" class="projeto-botao"><i class="devicon-github-original"></i><span
+                                data-i18n="proj.codigo">Código</span></a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="projetos-card">
+                <div class="projeto-midia">
+                    <img src="img/password-generate.jpeg" alt="Projeto Gerador de Senhas" class="projeto-imagem"
+                        loading="lazy" data-i18n-alt="proj.4.alt">
+                </div>
+                <div class="div-projetos">
+                    <h3 class="projeto-titulo" data-i18n="proj.4.titulo">Gerador de Senhas</h3>
+                    <p class="projeto-descricao" data-i18n="proj.4.desc">Gera senhas aleatórias com letras, números e
+                        símbolos, tamanho ajustável, aviso com Toastify e botão de copiar.</p>
+                    <div class="projeto-tecnologias">
+                        <span class="projeto-chip"><i class="devicon-html5-plain colored"></i>HTML5</span>
+                        <span class="projeto-chip"><i class="devicon-css3-plain colored"></i>CSS3</span>
+                        <span class="projeto-chip"><i class="devicon-javascript-plain colored"></i>JavaScript</span>
+                    </div>
+                    <div class="projeto-links">
+                        <a href="https://github.com/danilox100/password-generate" target="_blank"
+                            rel="noopener noreferrer" class="projeto-botao"><i class="devicon-github-original"></i><span
+                                data-i18n="proj.codigo">Código</span></a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="projetos-card">
+                <div class="projeto-midia">
+                    <img src="img/jokenpo.png" alt="Projeto Jokenpô" class="projeto-imagem" loading="lazy"
+                        data-i18n-alt="proj.8.alt">
+                </div>
+                <div class="div-projetos">
+                    <h3 class="projeto-titulo" data-i18n="proj.8.titulo">Jokenpô</h3>
+                    <p class="projeto-descricao" data-i18n="proj.8.desc">Pedra, Papel e Tesoura contra o computador, com
+                        jogada aleatória e resultado de vitória, derrota ou empate.</p>
+                    <div class="projeto-tecnologias">
+                        <span class="projeto-chip"><i class="devicon-html5-plain colored"></i>HTML5</span>
+                        <span class="projeto-chip"><i class="devicon-css3-plain colored"></i>CSS3</span>
+                        <span class="projeto-chip"><i class="devicon-javascript-plain colored"></i>JavaScript</span>
+                    </div>
+                    <div class="projeto-links">
+                        <a href="https://github.com/danilox100/Jokenpo" target="_blank" rel="noopener noreferrer"
+                            class="projeto-botao"><i class="devicon-github-original"></i><span
+                                data-i18n="proj.codigo">Código</span></a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="projetos-card">
+                <div class="projeto-midia">
+                    <img src="img/devsorteio.png" alt="Projeto DevSorteio" class="projeto-imagem" loading="lazy"
+                        data-i18n-alt="proj.7.alt">
+                </div>
+                <div class="div-projetos">
+                    <h3 class="projeto-titulo" data-i18n="proj.7.titulo">DevSorteio</h3>
+                    <p class="projeto-descricao" data-i18n="proj.7.desc">Sorteia números aleatórios em um intervalo
+                        definido pelo usuário, com validação de campos e tratamento de erros.</p>
+                    <div class="projeto-tecnologias">
+                        <span class="projeto-chip"><i class="devicon-html5-plain colored"></i>HTML5</span>
+                        <span class="projeto-chip"><i class="devicon-css3-plain colored"></i>CSS3</span>
+                        <span class="projeto-chip"><i class="devicon-javascript-plain colored"></i>JavaScript</span>
+                    </div>
+                    <div class="projeto-links">
+                        <a href="https://github.com/danilox100/DevSorteio" target="_blank" rel="noopener noreferrer"
+                            class="projeto-botao"><i class="devicon-github-original"></i><span
+                                data-i18n="proj.codigo">Código</span></a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="projetos-card">
+                <div class="projeto-midia">
+                    <img src="img/relogio.png" alt="Projeto Relógio Digital e Analógico" class="projeto-imagem"
+                        loading="lazy" data-i18n-alt="proj.10.alt">
+                    <video class="projeto-video" src="videos/relogio.mp4" muted loop playsinline preload="none"></video>
+                </div>
+                <div class="div-projetos">
+                    <h3 class="projeto-titulo" data-i18n="proj.10.titulo">Relógio Digital e Analógico</h3>
+                    <p class="projeto-descricao" data-i18n="proj.10.desc">Relógio digital e analógico com atualização
+                        automática a cada segundo e ponteiros em movimento.</p>
+                    <div class="projeto-tecnologias">
+                        <span class="projeto-chip"><i class="devicon-html5-plain colored"></i>HTML5</span>
+                        <span class="projeto-chip"><i class="devicon-css3-plain colored"></i>CSS3</span>
+                        <span class="projeto-chip"><i class="devicon-javascript-plain colored"></i>JavaScript</span>
+                    </div>
+                    <div class="projeto-links">
+                        <a href="https://github.com/danilox100/clocks-digital-analogic" target="_blank"
+                            rel="noopener noreferrer" class="projeto-botao"><i class="devicon-github-original"></i><span
+                                data-i18n="proj.codigo">Código</span></a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="projetos-card">
+                <div class="projeto-midia">
+                    <img src="img/cronometro.png" alt="Projeto Cronômetro" class="projeto-imagem" loading="lazy"
+                        data-i18n-alt="proj.9.alt">
+                </div>
+                <div class="div-projetos">
+                    <h3 class="projeto-titulo" data-i18n="proj.9.titulo">Cronômetro</h3>
+                    <p class="projeto-descricao" data-i18n="proj.9.desc">Cronômetro com iniciar, pausar e zerar,
+                        atualizando segundos e minutos em tempo real.</p>
+                    <div class="projeto-tecnologias">
+                        <span class="projeto-chip"><i class="devicon-html5-plain colored"></i>HTML5</span>
+                        <span class="projeto-chip"><i class="devicon-css3-plain colored"></i>CSS3</span>
+                        <span class="projeto-chip"><i class="devicon-javascript-plain colored"></i>JavaScript</span>
+                    </div>
+                    <div class="projeto-links">
+                        <a href="https://github.com/danilox100/projeto-cronometro" target="_blank"
+                            rel="noopener noreferrer" class="projeto-botao"><i class="devicon-github-original"></i><span
+                                data-i18n="proj.codigo">Código</span></a>
+                    </div>
+                </div>
+            </article>
+
         </div>
     </section>
 
@@ -284,6 +461,7 @@
 
     <script src="traducoes.js"></script>
     <script src="script.js"></script>
+    <script src="videohover.js"></script>
 </body>
 
 </html>

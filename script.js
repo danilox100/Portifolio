@@ -190,3 +190,4 @@ document.querySelectorAll('a[href="#projetos"], a[href="#contato"]').forEach((li
 });
 
 aplicarIdioma();
+
